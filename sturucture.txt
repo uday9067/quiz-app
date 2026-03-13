@@ -1,0 +1,20 @@
+quiz-app/
+├── components/
+│   ├── HostPanel.js
+│   ├── UserQuiz.js
+│   ├── WaitingRoom.js
+│   └── Leaderboard.js
+├── /
+│   ├── index.js
+│   ├── host/
+│   │   └── [roomId].js
+│   ├── join/
+│   │   └── [roomId].js
+│   └── api/
+│       └── socket.js
+├── lib/
+│   ├── socket.js
+│   └── store.js
+├── styles/
+│   └── globals.css
+└── package.json
